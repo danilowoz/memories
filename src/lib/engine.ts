@@ -387,6 +387,7 @@ export class Engine {
   }
 
   private snapToNearest() {
+    if (this.view === "grid") return;
     const target = this.scroll[this.view].target;
     const snap = this.nearestSnap(this.view, target);
     if (Math.abs(snap - target) > SNAP_TOLERANCE) this.scrollTo(snap);

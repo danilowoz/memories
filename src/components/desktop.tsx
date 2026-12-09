@@ -57,21 +57,17 @@ export const Desktop = ({
     const stopListening = engine.onStateChange(rerender);
     engine.start();
 
-    const VERTICAL_STEPS: Record<string, 1 | -1> = {
+    const STEPS: Record<string, 1 | -1> = {
       ArrowDown: 1,
-      ArrowUp: -1,
-    };
-    const HORIZONTAL_STEPS: Record<string, 1 | -1> = {
       ArrowRight: 1,
+      ArrowUp: -1,
       ArrowLeft: -1,
     };
     const handleKeys = (event: KeyboardEvent) => {
       if (event.metaKey || event.altKey || event.ctrlKey) return;
-      const inList = engine.view === "list";
-      const step =
-        VERTICAL_STEPS[event.code] ??
-        (inList ? HORIZONTAL_STEPS[event.code] : undefined);
-      if (event.code === "Escape" && inList) {
+      if (engine.view !== "list") return;
+      const step = STEPS[event.code];
+      if (event.code === "Escape") {
         engine.toggleView();
       } else if (step) {
         event.preventDefault();
