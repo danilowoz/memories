@@ -21,14 +21,6 @@
         "height": 1536
       },
       {
-        "id": 2,
-        "date": "09/10/2022",
-        "location": "Kotor, Montenegro",
-        "filename": "/travel/IMG_4987.jpg",
-        "width": 1024,
-        "height": 1556
-      },
-      {
         "id": 3,
         "date": "05/25/2024",
         "location": "Agra, India",
@@ -46,28 +38,20 @@
         "height": 1556
       },
       {
-        "id": 5,
-        "date": "02/01/2025",
-        "location": "Barra Velha, Brazil",
-        "filename": "/travel/DSCF1792.jpg",
-        "width": 1024,
-        "height": 1556
-      },
-      {
         "id": 6,
         "date": "04/26/2024",
         "location": "Annapurna Base Camp, Nepal",
         "filename": "/travel/000055.jpg",
-        "width": 1024,
-        "height": 1556
+        "width": 1367,
+        "height": 2048
       },
       {
         "id": 7,
         "date": "06/29/2023",
         "location": "Florianópolis, Brazil",
         "filename": "/travel/000059.jpg",
-        "width": 1025,
-        "height": 1556
+        "width": 1369,
+        "height": 2048
       },
       {
         "id": 8,
@@ -122,8 +106,8 @@
         "date": "05/25/2024",
         "location": "Agra, India",
         "filename": "/travel/IMG_7790.jpg",
-        "width": 1024,
-        "height": 1536
+        "width": 1536,
+        "height": 2048
       },
       {
         "id": 15,
@@ -146,14 +130,6 @@
         "date": "06/06/2025",
         "location": "London, England",
         "filename": "/travel/london.jpg",
-        "width": 1024,
-        "height": 1536
-      },
-      {
-        "id": 18,
-        "date": "06/06/2025",
-        "location": "Copenhagen, Denmark",
-        "filename": "/travel/louisiana.jpg",
         "width": 1024,
         "height": 1536
       },
@@ -218,8 +194,8 @@
         "date": "09/17/2026",
         "location": "Fairy Meadows, Pakistan",
         "filename": "/travel/DSCF9803.jpg",
-        "width": 1024,
-        "height": 1536
+        "width": 1365,
+        "height": 2048
       },
       {
         "id": 45,
@@ -228,6 +204,310 @@
         "filename": "/travel/DSCF0001.jpg",
         "width": 1024,
         "height": 1536
+      },
+      {
+        "id": 50,
+        "date": "04/26/2024",
+        "location": "Kathmandu, Nepal",
+        "filename": "/travel/000057.jpg",
+        "width": 1367,
+        "height": 2048
+      },
+      {
+        "id": 51,
+        "date": "04/26/2024",
+        "location": "Kathmandu, Nepal",
+        "filename": "/travel/000066.jpg",
+        "width": 2048,
+        "height": 1367
+      },
+      {
+        "id": 52,
+        "date": "04/14/2024",
+        "location": "Varanasi, India",
+        "filename": "/travel/IMG_7326.jpg",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "id": 53,
+        "date": "04/14/2024",
+        "location": "Varanasi, India",
+        "filename": "/travel/IMG_7337.jpg",
+        "width": 1535,
+        "height": 2048
+      },
+      {
+        "id": 54,
+        "date": "05/29/2019",
+        "location": "Sahara Desert, Morocco",
+        "filename": "/travel/IMG_0097.jpg",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "id": 55,
+        "date": "09/07/2025",
+        "location": "Sesriem, Namibia",
+        "filename": "/travel/IMG_8250.jpg",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "id": 56,
+        "date": "09/07/2025",
+        "location": "Sesriem, Namibia",
+        "filename": "/travel/DSCF4861.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 57,
+        "date": "09/08/2025",
+        "location": "Sossusvlei, Namibia",
+        "filename": "/travel/DSCF4905.jpg",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "id": 58,
+        "date": "09/08/2025",
+        "location": "Sossusvlei, Namibia",
+        "filename": "/travel/DSCF4964.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 59,
+        "date": "09/08/2025",
+        "location": "Deadvlei, Namibia",
+        "filename": "/travel/DSCF5032.jpg",
+        "width": 1364,
+        "height": 2048
+      },
+      {
+        "id": 60,
+        "date": "09/09/2025",
+        "location": "Namib Desert, Namibia",
+        "filename": "/travel/DSCF5110.jpg",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "id": 61,
+        "date": "09/10/2025",
+        "location": "Skeleton Coast, Namibia",
+        "filename": "/travel/DSCF5201.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 62,
+        "date": "09/10/2025",
+        "location": "Damaraland, Namibia",
+        "filename": "/travel/DSCF5287.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 63,
+        "date": "09/11/2025",
+        "location": "Kaokoland, Namibia",
+        "filename": "/travel/DSCF5338.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 64,
+        "date": "09/12/2025",
+        "location": "Etosha National Park, Namibia",
+        "filename": "/travel/DSCF5516.jpg",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "id": 65,
+        "date": "09/18/2025",
+        "location": "Zambezi Region, Namibia",
+        "filename": "/travel/DSCF5994.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 66,
+        "date": "09/18/2025",
+        "location": "Zambezi Region, Namibia",
+        "filename": "/travel/DSCF6130.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 67,
+        "date": "09/20/2025",
+        "location": "Zambezi Region, Namibia",
+        "filename": "/travel/DSCF6196.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 68,
+        "date": "10/26/2025",
+        "location": "Porto, Portugal",
+        "filename": "/travel/DSCF6643.jpg",
+        "width": 1364,
+        "height": 2048
+      },
+      {
+        "id": 69,
+        "date": "04/05/2026",
+        "location": "Tunis, Tunisia",
+        "filename": "/travel/DSCF7614.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 70,
+        "date": "04/06/2026",
+        "location": "Sidi Bou Said, Tunisia",
+        "filename": "/travel/DSCF7644.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 71,
+        "date": "04/08/2026",
+        "location": "Oran, Algeria",
+        "filename": "/travel/DSCF7778.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 72,
+        "date": "04/08/2026",
+        "location": "Oran, Algeria",
+        "filename": "/travel/DSCF7853.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 73,
+        "date": "04/08/2026",
+        "location": "Oran, Algeria",
+        "filename": "/travel/DSCF7872.jpg",
+        "width": 1364,
+        "height": 2048
+      },
+      {
+        "id": 74,
+        "date": "09/17/2026",
+        "location": "Fairy Meadows, Pakistan",
+        "filename": "/travel/DSCF9850.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 75,
+        "date": "09/17/2026",
+        "location": "Gilgit, Pakistan",
+        "filename": "/travel/DSCF9917.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 76,
+        "date": "09/17/2026",
+        "location": "Gilgit, Pakistan",
+        "filename": "/travel/DSCF9926.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 77,
+        "date": "09/19/2026",
+        "location": "Hunza, Pakistan",
+        "filename": "/travel/DSCF0218.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 78,
+        "date": "09/19/2026",
+        "location": "Hunza, Pakistan",
+        "filename": "/travel/DSCF0221.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 79,
+        "date": "09/20/2026",
+        "location": "Hunza, Pakistan",
+        "filename": "/travel/DSCF0322.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 80,
+        "date": "09/21/2026",
+        "location": "Shandur Pass, Pakistan",
+        "filename": "/travel/DSCF0395.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 81,
+        "date": "09/21/2026",
+        "location": "Mastuj, Pakistan",
+        "filename": "/travel/IMG_7445.jpg",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "id": 82,
+        "date": "09/23/2026",
+        "location": "Chitral, Pakistan",
+        "filename": "/travel/DSCF0501.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 83,
+        "date": "09/23/2026",
+        "location": "Chitral, Pakistan",
+        "filename": "/travel/DSCF0534.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 84,
+        "date": "09/24/2026",
+        "location": "Chitral, Pakistan",
+        "filename": "/travel/DSCF0577.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 85,
+        "date": "09/25/2026",
+        "location": "Peshawar, Pakistan",
+        "filename": "/travel/DSCF0690.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 86,
+        "date": "10/09/2026",
+        "location": "Algarve, Portugal",
+        "filename": "/travel/DSCF0753.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 87,
+        "date": "10/09/2026",
+        "location": "Algarve, Portugal",
+        "filename": "/travel/DSCF0761.jpg",
+        "width": 1365,
+        "height": 2048
       }
     ]
   },
@@ -340,6 +620,30 @@
         "filename": "/her/000060_1.jpg",
         "width": 1025,
         "height": 1536
+      },
+      {
+        "id": 88,
+        "date": "09/09/2025",
+        "location": "Sossusvlei, Namibia",
+        "filename": "/her/000059_1.jpg",
+        "width": 1367,
+        "height": 2048
+      },
+      {
+        "id": 89,
+        "date": "09/08/2025",
+        "location": "Deadvlei, Namibia",
+        "filename": "/her/DSCF4988.jpg",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "id": 90,
+        "date": "09/18/2026",
+        "location": "Khunjerab Pass, Pakistan",
+        "filename": "/her/DSCF0056.jpg",
+        "width": 1365,
+        "height": 2048
       }
     ]
   },
