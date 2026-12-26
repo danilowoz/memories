@@ -12,7 +12,7 @@ import {
 } from "@/lib/data";
 import type { View } from "@/lib/engine";
 import React from "react";
-import { GroupingMenu, Toggle } from "./controls";
+import { GroupingMenu, Toggle, WebsiteLink } from "./controls";
 import { CoverTitle } from "./cover-title";
 import { LogoIcon } from "./icons";
 
@@ -155,6 +155,7 @@ export const Mobile = ({
             </div>
           </section>
         ))}
+        <WebsiteLink className="block p-4 pt-8 text-center" />
       </div>
 
       <GroupingMenu

@@ -75,5 +75,20 @@ export const GroupingMenu = ({
         by {item}
       </button>
     ))}
+    <WebsiteLink className="max-md:hidden ml-6" />
   </div>
+);
+
+export const WebsiteLink = ({ className }: { className?: string }) => (
+  <a
+    href="https://danilowoz.com"
+    target="_blank"
+    rel="noreferrer"
+    className={cn(
+      "text-neutral-400 text-sm hover:text-neutral-900 transition-colors",
+      className,
+    )}
+  >
+    danilowoz.com
+  </a>
 );
