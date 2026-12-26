@@ -508,6 +508,14 @@
         "filename": "/travel/DSCF0761.jpg",
         "width": 1365,
         "height": 2048
+      },
+      {
+        "id": 91,
+        "date": "12/26/2026",
+        "location": "Porto, Portugal",
+        "filename": "/travel/DSCF2338.jpg",
+        "width": 1352,
+        "height": 2048
       }
     ]
   },
@@ -724,6 +732,14 @@
         "date": "09/09/2025",
         "width": 768,
         "height": 512
+      },
+      {
+        "id": 92,
+        "date": "12/26/2026",
+        "location": "Porto, Portugal",
+        "filename": "/layers/DSCF2394.jpg",
+        "width": 2048,
+        "height": 1365
       }
     ]
   }
